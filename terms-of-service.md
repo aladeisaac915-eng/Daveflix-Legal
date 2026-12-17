@@ -1,4 +1,5 @@
 ---
+layout: default
 title: Terms Of Service
 permalink: /terms-of-service/
 ---

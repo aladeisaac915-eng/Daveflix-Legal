@@ -1,0 +1,133 @@
+:root {
+  color-scheme: dark;
+  --bg: #080F20;
+  --panel: #111C33;
+  --blue: #2563EB;
+  --glow: #60A5FA;
+  --muted: #91A0B9;
+  --white: #F5F8FF;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 50% 0%, #142d59 0%, transparent 48%),
+    var(--bg);
+  color: var(--white);
+  font-family: Inter, system-ui, Arial, sans-serif;
+  line-height: 1.8;
+}
+
+a { color: var(--glow); text-decoration: none; }
+a:hover { color: white; }
+
+.topbar {
+  min-height: 78px;
+  padding: 12px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: rgba(8,15,32,.92);
+  border-bottom: 1px solid rgba(96,165,250,.18);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(16px);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+.brand img { width: 43px; height: 43px; object-fit: contain; }
+nav { display: flex; gap: 24px; font-size: 14px; }
+
+main { width: min(900px, 90%); margin: auto; }
+
+.hero {
+  text-align: center;
+  padding: 76px 15px 48px;
+}
+
+.eyebrow {
+  color: var(--glow);
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 7vw, 58px);
+  line-height: 1.15;
+  margin: 15px 0;
+  letter-spacing: -2px;
+}
+
+.hero p { color: var(--muted); }
+
+.content {
+  background: rgba(17,28,51,.88);
+  border: 1px solid rgba(96,165,250,.18);
+  border-radius: 20px;
+  padding: clamp(22px, 5vw, 48px);
+  margin-bottom: 75px;
+  box-shadow: 0 25px 80px rgba(0,0,0,.25);
+  overflow-wrap: anywhere;
+}
+
+.content h2, .content h3 {
+  color: var(--glow);
+  line-height: 1.35;
+  margin-top: 35px;
+}
+
+.content h1 { color: white; }
+.content p, .content li { color: #D0D9EA; }
+.content strong { color: white; }
+
+.content hr {
+  border: 0;
+  border-top: 1px solid #293955;
+  margin: 30px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 15px;
+  border-top: 1px solid rgba(96,165,250,.18);
+  background: #070D19;
+  color: var(--muted);
+}
+
+.footer-brand {
+  color: white;
+  font-weight: 900;
+  letter-spacing: 5px;
+  font-size: 20px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin: 22px 0;
+}
+
+footer small { font-size: 12px; }
+
+@media(max-width: 520px) {
+  .topbar { padding: 12px 5%; }
+  .brand { letter-spacing: 1px; font-size: 13px; }
+  .brand img { width: 34px; height: 34px; }
+  nav { gap: 12px; font-size: 12px; }
+  .hero { padding-top: 55px; }
+}

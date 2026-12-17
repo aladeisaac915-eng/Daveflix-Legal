@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} | Daveflix</title>
+  <meta name="description" content="Official Daveflix Privacy Policy and Terms of Service.">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/images/daveflix-logo.png' | relative_url }}" alt="Daveflix logo">
+      <span>DAVEFLIX</span>
+    </a>
+    <nav>
+      <a href="{{ '/privacy-policy/' | relative_url }}">Privacy</a>
+      <a href="{{ '/terms-of-service/' | relative_url }}">Terms</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="eyebrow">DAVEFLIX OFFICIAL</span>
+      <h1>{{ page.title | default: "Legal Center" }}</h1>
+      <p>Your privacy. Your choices. Your entertainment.</p>
+    </section>
+    <article class="content">
+      {{ content }}
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-brand">DAVEFLIX</div>
+    <p>Stream. Watch. Enjoy.</p>
+    <p>Questions? <a href="mailto:daveflix.official@gmail.com">Contact Support</a></p>
+    <div class="footer-links">
+      <a href="{{ '/privacy-policy/' | relative_url }}">Privacy Policy</a>
+      <a href="{{ '/terms-of-service/' | relative_url }}">Terms of Service</a>
+    </div>
+    <small>© 2026 Daveflix. All rights reserved.</small>
+  </footer>
+</body>
+</html>
